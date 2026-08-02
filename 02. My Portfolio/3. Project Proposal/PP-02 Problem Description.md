@@ -1,1 +1,9 @@
-...
+Many gym-goers and fitness beginners experience difficulties when trying to consistently track their workouts and monitor their progress. Without a structured method of recording training information, users may struggle to remember previous workouts, compare improvements, and maintain motivation towards their fitness goals.
+
+My client, Grace Cho-Triganza, is a football player who regularly participates in strength and conditioning training. Through initial research and discussions, I identified that managing workout information and monitoring performance progress can be challenging when using informal methods such as memory, notes, or scattered records. This can make it difficult for users to analyse their training and understand whether they are improving over time.
+
+While there are existing fitness tracking applications available, many include complex features, subscription models, or advanced tools targeted towards experienced athletes. These applications may not be suitable for beginners or users who only require a simple method of recording workouts and viewing their progress.
+
+The identified problem is the lack of a simple and accessible fitness tracking solution that focuses on the essential needs of users who want to organise their workouts and maintain consistent training habits. A software solution is required to provide users with an efficient way to record exercise information, store workout history, and review their progress over time.
+
+The proposed GymTracker application will investigate how a simple Progressive Web Application (PWA) could address this problem by providing a focused platform for workout logging and progress monitoring.

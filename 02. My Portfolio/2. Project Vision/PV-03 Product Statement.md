@@ -1,1 +1,7 @@
-...
+GymTracker is designed for gym-goers and fitness beginners who struggle to track their workouts, monitor their progress, and remain consistent with their training. The application provides a simple and easy-to-use platform that allows users to log workouts, record exercises, sets, reps, and weights, and review their progress over time. By organising workout history in one place, GymTrack helps users build and maintain effective training habits.
+
+Unlike many existing fitness applications that are designed for advanced athletes or rely on paid subscriptions, social media features, and complex interfaces, GymTrack focuses on simplicity. It provides only the essential tools needed to record workouts and monitor progress, creating a distraction-free experience that is suitable for beginners and everyday gym users.
+
+GymTracker is a stand-alone Progressive Web Application (PWA) that operates independently within the user's personal environment. It does not depend on external fitness platforms, wearable devices, or third-party APIs. Instead, users manually enter their workout information, allowing them to take an active role in monitoring their own fitness journey. This approach keeps the application lightweight, reliable, private, and easy to maintain.
+
+Although GymTracker functions as an independent application, it can also be used alongside gym programs, personal trainers, or other fitness resources to support a user's overall training goals. The only requirement is access to the application through a compatible device, making deployment straightforward and ensuring the software remains accessible to individual users.

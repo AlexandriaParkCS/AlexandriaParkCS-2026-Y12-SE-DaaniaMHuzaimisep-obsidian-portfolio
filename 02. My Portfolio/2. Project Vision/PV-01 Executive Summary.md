@@ -1,1 +1,11 @@
-...
+GymTracker is a Progressive Web Application (PWA) designed to support gym-goers and fitness beginners who struggle to consistently record their workouts and monitor their progress. The purpose of this project is to provide users with a simple and accessible platform where they can log exercises, record sets, repetitions, and weights, and review their workout history over time.
+
+The initial investigation identified that my client, Grace Cho-Triganza, required a more organised way to manage fitness information and track training progress. Existing fitness applications often include advanced features, subscription models, or complex interfaces that may overwhelm users who only require basic workout tracking. GymTracker aims to address this gap by focusing on essential workout management features through a clean and easy-to-use interface.
+
+The key stakeholders identified for this project include the client, end users, and the development team. Each stakeholder has different requirements, including a reliable application for tracking fitness progress, a simple user experience, and a maintainable system structure that allows future improvements.
+
+Research into existing alternatives, including fitness tracking applications and manual tracking methods such as notebooks and spreadsheets, highlighted opportunities for GymTracker to provide a more focused solution. Unlike many competitor applications that include unnecessary features, GymTracker prioritises simplicity by concentrating on workout logging, progress monitoring, and organised session history.
+
+The core features planned for GymTracker include user authentication, workout logging, exercise management, workout history, and progress tracking. The application will operate as a stand-alone PWA, allowing users to access the system through modern web browsers without relying on external fitness platforms or wearable devices.
+
+Overall, GymTracker aims to provide a lightweight, user-friendly fitness tracking solution that encourages consistency, improves workout organisation, and supports users in achieving their personal fitness goals.
