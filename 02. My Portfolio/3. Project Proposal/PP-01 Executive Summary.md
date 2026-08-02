@@ -1,0 +1,13 @@
+# PP-01 Executive Summary
+
+GymTrack is a Progressive Web Application (PWA) designed to assist gym-goers and fitness beginners in recording, organising, and monitoring their workout progress. The purpose of this project is to address the difficulty many users experience when attempting to consistently track their training information and evaluate improvements over time.
+
+The project was developed in response to a problem identified through research and discussions with my client, Grace Cho-Triganza, a football player who regularly participates in strength and conditioning training. Current methods such as memory, handwritten notes, or scattered digital records can make it difficult for users to maintain accurate workout histories and analyse their performance. Existing fitness tracking applications often include unnecessary complexity, subscription requirements, or advanced features that may not suit beginners or users seeking a simple solution.
+
+GymTrack aims to provide a user-friendly and accessible platform that allows users to securely create accounts, log exercises, record weights and repetitions, review previous workout sessions, and monitor improvements through progress tracking. The application will focus on providing essential fitness tracking features while maintaining a simple interface that is easy to navigate for users with different levels of technical experience.
+
+The application will be developed as a Python Flask-based Progressive Web Application using HTML5, CSS3, JavaScript, SQLite, SQLAlchemy, and Flask-Login. Key features will include user authentication, workout management, exercise tracking, workout history, progress visualisation, and secure storage of user information. Security considerations will include password hashing, input validation, session management, and protection of personal workout data.
+
+A hybrid development methodology combining Waterfall and Agile approaches will be used throughout the project. Initial planning and design stages will follow a structured Waterfall approach to establish requirements, system designs, and documentation. Development will then use Agile sprint cycles to implement, test, and refine individual features based on feedback and evaluation.
+
+The final deliverables will include a fully functional GymTrack application, source code repository, technical documentation, user guide, and evaluation reports. The success of the project will be measured by the application's ability to provide users with an efficient method of recording workouts, viewing progress, and maintaining consistent training habits while meeting the requirements identified by the client.
